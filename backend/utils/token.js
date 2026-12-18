@@ -16,6 +16,11 @@ function getSecret() {
   return secret
 }
 
+// Fail early when JWT configuration is missing, before any database work.
+export function assertTokenConfig() {
+  getSecret()
+}
+
 function getExpiresIn() {
   const value = process.env.JWT_EXPIRES_IN
   return typeof value === 'string' && value.trim().length > 0 ? value.trim() : DEFAULT_EXPIRES_IN
