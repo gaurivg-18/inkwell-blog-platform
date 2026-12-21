@@ -4,6 +4,7 @@ import cors from 'cors'
 import 'dotenv/config'
 import pool from './config/db.js'
 import authRoutes from './routes/authRoutes.js'
+import postRoutes from './routes/postRoutes.js'
 
 const app = express()
 const PORT = process.env.PORT || 5000
@@ -38,6 +39,9 @@ app.get('/api/health', async (_req, res) => {
 
 // Auth routes
 app.use('/api/auth', authRoutes)
+
+// Post routes
+app.use('/api/posts', postRoutes)
 
 // 404 handler
 app.use((req, res) => {
