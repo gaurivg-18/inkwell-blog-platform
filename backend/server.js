@@ -5,6 +5,7 @@ import 'dotenv/config'
 import pool from './config/db.js'
 import authRoutes from './routes/authRoutes.js'
 import postRoutes from './routes/postRoutes.js'
+import commentRoutes from './routes/commentRoutes.js'
 
 const app = express()
 const PORT = process.env.PORT || 5000
@@ -42,6 +43,9 @@ app.use('/api/auth', authRoutes)
 
 // Post routes
 app.use('/api/posts', postRoutes)
+
+// Comment routes
+app.use('/api', commentRoutes)
 
 // 404 handler
 app.use((req, res) => {
