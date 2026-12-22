@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import client, { getErrorMessage } from '../api/client.js'
 import { useAuth } from '../context/AuthContext.jsx'
+import Comments from '../components/Comments.jsx'
 
 function formatDate(value) {
   const date = new Date(value)
@@ -102,6 +103,7 @@ export default function PostDetail() {
           <Link className="post-cancel" to="/posts">&larr; All stories</Link>
         </div>
       ) : (
+        <>
         <article className="post-article">
           <p className="post-meta">
             <span className="author">{post.author?.username || 'Unknown author'}</span>
@@ -128,6 +130,8 @@ export default function PostDetail() {
             </div>
           ) : null}
         </article>
+        <Comments postId={post.id} />
+        </>
       )}
 
       <div className="post-back">
