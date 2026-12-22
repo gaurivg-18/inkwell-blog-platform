@@ -4,6 +4,9 @@ import { useAuth } from './context/AuthContext.jsx'
 import Login from './pages/Login.jsx'
 import Register from './pages/Register.jsx'
 import Profile from './pages/Profile.jsx'
+import Posts from './pages/Posts.jsx'
+import PostDetail from './pages/PostDetail.jsx'
+import PostEditor from './pages/PostEditor.jsx'
 
 function Home() {
   const { user, logout } = useAuth()
@@ -13,6 +16,7 @@ function Home() {
       <nav className="nav">
         <Link className="brand" to="/">inkwell<span>.</span></Link>
         <div className="nav-links">
+          <Link to="/posts">Posts</Link>
           {user ? (
             <>
               <Link to="/profile">{user.username}</Link>
@@ -59,6 +63,24 @@ export default function App() {
         element={
           <ProtectedRoute>
             <Profile />
+          </ProtectedRoute>
+        }
+      />
+      <Route path="/posts" element={<Posts />} />
+      <Route
+        path="/posts/new"
+        element={
+          <ProtectedRoute>
+            <PostEditor />
+          </ProtectedRoute>
+        }
+      />
+      <Route path="/posts/:id" element={<PostDetail />} />
+      <Route
+        path="/posts/:id/edit"
+        element={
+          <ProtectedRoute>
+            <PostEditor />
           </ProtectedRoute>
         }
       />

@@ -51,3 +51,57 @@ footer { border-top: 1px solid #30342f; padding: 24px 0; color: #73796f; font-si
   .nav-links { gap: 14px; }
   h1 { letter-spacing: -3px; }
 }
+
+/* Blog posts: listing, single post, editor */
+.page-top { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid #30342f; }
+.posts-page h1, .post-page h1, .editor-page h1 { font-size: clamp(42px, 7vw, 72px); letter-spacing: -3px; line-height: 1; margin: 18px 0 12px; }
+.posts-head { padding: clamp(48px, 8vh, 88px) 0 44px; max-width: 720px; }
+.form-success { color: #b9d3a8; background: #1b2618; border: 1px solid #385033; border-radius: 3px; padding: 10px 12px; font-size: 14px; margin: 24px 0 0; max-width: 720px; }
+.posts-status { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; padding: 36px 0 56px; max-width: 560px; }
+.post-retry { background: none; border: 0; color: #c8a878; cursor: pointer; font: inherit; font-size: 14px; padding: 0; text-decoration: underline; }
+.post-cancel { color: #a8ada5; font-size: 14px; }
+.post-cancel:hover { color: #c8a878; }
+
+/* Post listing */
+.post-list { border-top: 1px solid #30342f; }
+.post-card { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 16px 36px; padding: 36px 0; border-bottom: 1px solid #30342f; }
+.post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; color: #73796f; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; }
+.post-meta .author { color: #c8a878; }
+.post-card-title { font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: clamp(26px, 3.2vw, 38px); line-height: 1.14; letter-spacing: -1.2px; margin: 0 0 12px; }
+.post-card-title a:hover { color: #c8a878; }
+.post-card:first-child .post-card-title { font-size: clamp(32px, 4.4vw, 52px); letter-spacing: -1.8px; }
+.post-snippet { color: #a8ada5; font-size: 16px; line-height: 1.8; margin: 0 0 16px; max-width: 640px; }
+.post-read { color: #c8a878; font-size: 13px; font-weight: 650; display: inline-flex; align-items: center; gap: 8px; }
+.post-read:hover { color: #d5bd98; }
+.posts-empty { border-top: 1px solid #30342f; padding: 60px 0 72px; max-width: 560px; }
+.posts-empty h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: clamp(28px, 4vw, 40px); letter-spacing: -1px; margin: 0 0 12px; }
+.posts-empty p { color: #a8ada5; line-height: 1.8; margin: 0 0 24px; }
+
+/* Single post */
+.post-page .post-notice { margin-bottom: 0; }
+.post-article { padding: clamp(48px, 8vh, 84px) 0 32px; max-width: 760px; }
+.post-article h1 { margin: 18px 0 30px; }
+.post-content { color: #d4d4cd; font-size: 17px; line-height: 1.9; white-space: pre-wrap; overflow-wrap: anywhere; }
+.post-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 44px; padding-top: 24px; border-top: 1px solid #30342f; }
+.post-delete { background: none; border: 1px solid #5a352b; border-radius: 3px; color: #e3a08c; cursor: pointer; font: inherit; font-size: 14px; padding: 12px 18px; }
+.post-delete:hover { background: #2a1c18; }
+.post-delete:disabled { opacity: .65; cursor: not-allowed; }
+.post-delete-error { margin-top: 28px; }
+.post-back { padding: 8px 0 72px; color: #a8ada5; font-size: 14px; }
+.post-back a:hover { color: #c8a878; }
+
+/* Editor */
+.editor-page .editor-block { padding: clamp(44px, 8vh, 80px) 0 80px; max-width: 780px; }
+.post-form { display: flex; flex-direction: column; gap: 22px; margin-top: 8px; }
+.field input.post-title-input { font-family: Georgia, "Times New Roman", serif; font-size: clamp(22px, 3vw, 32px); letter-spacing: -0.6px; padding: 14px 16px; }
+.field textarea { background: #171a17; border: 1px solid #30342f; border-radius: 3px; color: #f5f2eb; font: inherit; font-size: 16px; line-height: 1.8; padding: 14px; resize: vertical; min-height: 380px; width: 100%; }
+.field textarea:focus { border-color: #c8a878; outline: none; }
+.field textarea:disabled { opacity: .65; }
+.post-form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; }
+
+@media (max-width: 700px) {
+  .page-top { min-height: 72px; flex-wrap: wrap; padding: 16px 0; }
+  .post-card { grid-template-columns: 1fr; gap: 14px; padding: 28px 0; }
+  .post-article, .editor-page .editor-block { padding-top: 44px; }
+  .field textarea { min-height: 300px; }
+}
