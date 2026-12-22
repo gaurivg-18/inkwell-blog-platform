@@ -6,6 +6,7 @@ import pool from './config/db.js'
 import authRoutes from './routes/authRoutes.js'
 import postRoutes from './routes/postRoutes.js'
 import commentRoutes from './routes/commentRoutes.js'
+import userRoutes from './routes/userRoutes.js'
 
 const app = express()
 const PORT = process.env.PORT || 5000
@@ -46,6 +47,9 @@ app.use('/api/posts', postRoutes)
 
 // Comment routes
 app.use('/api', commentRoutes)
+
+// User profile routes
+app.use('/api/users', userRoutes)
 
 // 404 handler
 app.use((req, res) => {
