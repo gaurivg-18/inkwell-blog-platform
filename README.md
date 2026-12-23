@@ -241,7 +241,7 @@ These results reflect the development-stage validation performed on the project.
 
 ## GitHub Repository
 
-**Repository:** [Inkwell — Full-Stack Blog Platform](https://github.com/gaurivg-18/inkwell-blog-platform)
+**Repository:** [Inkwell – Full-Stack Blog Platform](https://github.com/gaurivg-18/inkwell-blog-platform)
 
 ## Learning Outcomes
 
