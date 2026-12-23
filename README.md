@@ -241,7 +241,7 @@ These results reflect the development-stage validation performed on the project.
 
 ## GitHub Repository
 
-[Inkwell — Full-Stack Blog Platform](https://github.com/gaurivg-18/inkwell-blog-platform)
+**Repository:** [Inkwell — Full-Stack Blog Platform](https://github.com/gaurivg-18/inkwell-blog-platform)
 
 ## Learning Outcomes
 
@@ -262,4 +262,10 @@ Through this project, I gained practical experience in:
 - Implement login and registration rate limiting.
 - Add image upload functionality for user profiles and blog posts.
 - Introduce additional content discovery and filtering features.
-- Improve authentication session
+- Improve authentication session management.
+
+---
+
+**Project:** Inkwell — Full-Stack Blog Platform  
+**Internship Project Name:** Full-Stack Blog with Auth  
+**Intern ID:** CIS1080
